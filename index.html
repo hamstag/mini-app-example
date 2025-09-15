@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Mini Martket Hub</title>
+        <link rel="stylesheet" href="/src/style.css" />
+    </head>
+    <body class="bg-gray-100 min-h-screen text-gray-800">
+        <header>
+            <nav class="bg-white p-4 flex justify-around">
+                <a href="/" class="text-blue-600">Home</a>
+                <a href="/about" class="text-blue-600">About</a>
+                <a href="/profile" class="text-blue-600">Profile</a>
+                <a href="/sse" class="text-blue-600">SSE</a>
+            </nav>
+        </header>
+
+        <main id="router-view" class="p-4"></main>
+
+        <div
+            id="auth-loading"
+            style="
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 9999;
+                background: rgba(255, 255, 255, 0.8);
+                justify-content: center;
+                align-items: center;
+                font-size: 20px;
+            "
+        >
+            Refreshing token...
+        </div>
+
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>
